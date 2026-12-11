@@ -26,7 +26,7 @@ A village link has a superficial resemblance to a hyperlink, but:
 
 * A hyperlink points from one place to another. It is a one-headed arrow. A village link is two-headed
 * A village link asserts equality
-* A village Link has a domain over _information_ - a domain larger than the web.
+* A village Link has a domain over _information_. A hyperlink has a domain on the web.
 
 ### Primitive
 
@@ -41,8 +41,8 @@ M = [A in X] = [B in Y]
 ```
 Or, more carefully, the trace-in-the-memory-system _is_ the meme.
 
-The equality in the primitive is strict and may be assigned a Boolean value TRUE or FALSE by a process. If the link has a publisher, the publisher is making an assertion. 
-If a process assigns a truth-value, the process is making a judgement. None of these things imply minor-case 'true'.
+The equality in the primitive is strict. A village link may be assigned a Boolean value TRUE or FALSE by some process. If the link has a publisher, the publisher is making an assertion. 
+If a process assigns a truth-value, the process is making a judgement. Neither of these things imply minor-case 'true'.
 
 ### Star credentials
 
@@ -97,23 +97,40 @@ When an entity presents a star credential, it is saying:
 > In any proposed interaction with you, these are the frameworks that are available to control transaction cost and risk.
 > Will you open your door?
 
-### The hypotheis
+### Hypotheses
 
 From the perspective of the primitive, the centre of a star is a meme like any other. 
 In practice, we have found it useful to call this meme the _hypothesis_.
 In the Cobble repo, the hypothesis would normally be an entity. 
 In an authentication process, an entity might present the hypothesis _Joe Rasmussen_ to a room's _door_.
 
-### The close-in web
-
-The World Wide Web tempts us with connection to every thing. It follows that it might connect us to every _dangerous_ thing.
-
-
 ### Endpoint labels
 
-### Reputation, governance
+The project has developed a codec where the endpoints of village links (and hence star credentials) are encoded and decoded from URIs ... but in fact the original intention was that an endpoint can be any label.
 
+In the further development of [Cobble](https://github.com/Inky-Tech-Pty-Ltd/Cobble/) we are noticing that star credentials will often (maybe usually) be assessed at a membrane by a door. In these cases, proximity in the graph does a great deal of the work of disambiguation. It matters only that the labels are meaningful to their intended audience.
 
+For example, I could generate a star credential where the hypothesis is 'people who share half of my DNA' that has endpoint labels {Duncan, Jean, Brigid, Tully, Hugo}. For any audience 'adjacent to the membrane' ... that is to say, for any audience where this credential might be useful, I do not need any further disambiguation.
+
+The example of 'locally intelligible labels' generalises to the dabs of scent left by Rover. They are intelligible to Spot.
+
+### The In-Close Web
+
+The World Wide Web tempts us with connections world wide, to universality. It follows that it might connect us to _every_ dangerous object in the universe.
+Only a crazy person would contemplate connecting to such a thing.
+
+The world imagined in the Inky Tech projects is of a web that is _normally_ in-close, highly refereed, and reputational against local norms.
+It's not really a 'web of trust' because it does not shy away from the fundamentals of competition. 
+It is more like a food web - it contains object that may present opportunities and/or threats - but more importantly it contains objects that are _known_.
+
+### Governance
+
+Our sister-project [Cobble](https://github.com/Inky-Tech-Pty-Ltd/Cobble/) attempts to create a world where entities can squabble over memes driven by commercial considerations and reputational considerations.
+We have an idea and the beginnings of an implementation of each
+
+For the commercial considerations, we have a 'Cobble Market' menu that can display what things the entity has to offer, and what 'wishlist' items it might like to acquire. When LLM intelligences join a meeting by API, (charging by token,) the app has existing functionality to display estimates of those charges by LLM, by meeting, and across all meetings. There is no infrastructure yet to support a room charging a ticket price for entry.
+
+For the reputational considerations, we have entities with membranes that are guarded by doors. Our imagined community could write doors that assess evidence of any type. We believe that star credentials are a way to gather bundles of evidence of any type. We plan to write some doors that assess star credentials. Ultimate goverenace in our villages is by inclusion or exclusion. The door is the law.
 
 ## Artefacts
 
