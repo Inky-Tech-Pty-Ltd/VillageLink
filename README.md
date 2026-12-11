@@ -145,4 +145,6 @@ For the reputational considerations, we have entities with membranes that are gu
 ### Work that has been spun off elsewhere:
 
 - A repo, [Cobble](https://github.com/Inky-Tech-Pty-Ltd/Cobble), with an app to cobble together a self-sovereign entity from information sources and intelligence sources. 
-- A repo, [information-is-life](https://github.com/Inky-Tech-Pty-Ltd/information-is-life), motivated by this provocation: **Genes are information encoded in base pairs. Memes are information encoded in _any medium_. A gene is a special case of a meme. **
+- A repo, [information-is-life](https://github.com/Inky-Tech-Pty-Ltd/information-is-life), motivated by this provocation:
+
+    > Genes are information encoded in base pairs. Memes are information encoded in _any medium_. A gene is a special case of a meme.
