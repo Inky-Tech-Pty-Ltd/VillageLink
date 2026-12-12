@@ -114,12 +114,12 @@ For example, I could generate a star credential where the hypothesis is 'people 
 
 The example of 'locally intelligible labels' generalises to the dabs of scent left by Rover. They are intelligible to Spot.
 
-### The In-Close Web
+### The Close-in Web
 
 The World Wide Web tempts us with connections worldwide, to universality. It follows that it might connect us to _every_ dangerous object in the universe.
 Only a crazy person would contemplate connecting to such a thing.
 
-The world imagined in the Inky Tech projects is of a web that is _normally_ in-close, highly refereed, and reputational against local norms.
+The world imagined in the Inky Tech projects is of a web that is _normally_ close-in, highly refereed, and reputational against local norms.
 It's not really a 'web of trust' because it does not shy away from the fundamentals of competition. 
 It is more like a food web - it contains objects that may present opportunities and/or threats - but more importantly it contains objects that are _known_.
 
